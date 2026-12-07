@@ -1,0 +1,6 @@
+{
+  "name": "QuoteCraft",
+  "description": "Quotation and invoice management application for small businesses with PDF generation, customer directory, and payment tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
